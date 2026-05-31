@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Style 4 — Warm & Cozy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Lora', serif;
+    background:
+      linear-gradient(160deg, #FAF0E1 0%, #F4E2C9 45%, #E8C9A0 100%);
+    color: #3D2817;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 2rem;
+  }
+  .card {
+    background: #FFF8EE;
+    max-width: 580px;
+    width: 100%;
+    padding: 3rem 2.8rem;
+    border-radius: 22px;
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.7) inset,
+      0 24px 48px rgba(90, 56, 22, 0.12),
+      0 6px 14px rgba(90, 56, 22, 0.06);
+    border: 1px solid rgba(151, 105, 60, 0.15);
+  }
+  .progress-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
+  }
+  .progress-dots { display: flex; gap: 0.4rem; }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: rgba(151, 105, 60, 0.2);
+  }
+  .dot.active { background: #97693C; }
+  .progress-text {
+    font-size: 0.82rem;
+    color: #8C6A47;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: 2.2rem;
+    line-height: 1.18;
+    margin-bottom: 2rem;
+    color: #3D2817;
+    letter-spacing: -0.005em;
+  }
+  .answers { display: grid; gap: 0.7rem; }
+  .answer {
+    padding: 1.1rem 1.3rem;
+    background: rgba(255, 244, 226, 0.6);
+    border: 1px solid rgba(151, 105, 60, 0.18);
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1rem;
+    color: #4A341F;
+    font-weight: 500;
+  }
+  .answer:hover {
+    background: #FFEFD3;
+    border-color: #97693C;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(151, 105, 60, 0.15);
+  }
+  .icon {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: rgba(151, 105, 60, 0.12);
+    display: grid;
+    place-items: center;
+    font-size: 1rem;
+  }
+  .style-label {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    color: #8C6A47;
+    font-family: 'DM Serif Display', serif;
+    font-size: 0.95rem;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <div class="style-label">Style 4 — Warm &amp; Cozy</div>
+  <div class="card">
+    <div class="progress-wrap">
+      <div class="progress-dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+      <span class="progress-text">Question 1 of 5</span>
+    </div>
+    <h1>How do you start your morning?</h1>
+    <div class="answers">
+      <div class="answer"><span class="icon">⚡</span>Pre-dawn workout, hit the ground running</div>
+      <div class="answer"><span class="icon">☕</span>Slow coffee, podcast in the background</div>
+      <div class="answer"><span class="icon">🥐</span>Cinnamon roll and a sugary latte</div>
+      <div class="answer"><span class="icon">🌙</span>I was already awake</div>
+    </div>
+  </div>
+</body>
+</html>
